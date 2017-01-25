@@ -33,5 +33,7 @@ _Note: Add ethanol slowly using the wall of your recipient. You can incline 30-4
 
 
 ## References
-http://www.instructables.com/id/Extracting-DNA-from-Strawberries/?ALLSTEPS
-https://www.genome.gov/pages/education/modules/strawberryextractioninstructions.pdf
+https://diybio.org/2009/03/20/extract-dna-from-strawberries/   
+http://www.instructables.com/id/Extracting-DNA-from-Strawberries/?ALLSTEPS   
+https://www.genome.gov/pages/education/modules/strawberryextractioninstructions.pdf   
+http://www.protocol-online.org/prot/Molecular_Biology/DNA/DNA_Extraction___Purification/index.html   
