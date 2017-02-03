@@ -55,6 +55,7 @@ Note: Depending on temperature of the room and other factors, a newly streaked c
 
 ##References
 http://aem.asm.org/content/69/11/6938.full   
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703662/   
 http://www.disknet.com/indiana_biolab/b203.htm  
 http://www.bionity.com/en/encyclopedia/Vibrio_fischeri.html  
 http://www.instructables.com/id/Bioluminescent-Bacterial-Lightbulb-Water-Polluti/  
