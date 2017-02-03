@@ -1,15 +1,16 @@
 ##Description
-_Using common household items, you can culture Vibrio fischeri bacteria._   
+_Using common household items, you can culture Vibrio fischeri bacteria._  
+ 
 Vibrio fischeri is a rod-shaped bacterium found globally in the marine environments. It has bioluminescent properties, and is found predominantly in symbiosis with various marine animals, such as the bobtail squid.  
 The bioluminescence of _V.fischeri_ is caused by transcription induced by population-dependent quorum sensing and it appears to follow a circadian rhythm (brighter during the nighttime than daytime).  
 
 ##Materials
 Fresh squid, as fresh as possible (Markets next to shorelines are best)   
-Sterile Petri Dishes (or glass bowls that can withstand being boiled)
-Sterile Q tip or loop of solid wire
-Pressure Cooker (optional but highly recomended)
-Large Beaker or saucepan
-Med size Erlenmeyer flask (optional)
+Sterile Petri Dishes (or glass bowls that can withstand being boiled)   
+Sterile Q tip (solid wire loop, sterile toothpick)  
+Pressure cooker  
+Erlenmeyer (or similar)  
+Aluminium foil  
 
 ###DIY Growth medium for Vibrio sp.  
 30 g NaCl  
@@ -22,8 +23,7 @@ Q.S. destillerd H2O 1000ml
 _Note: If you want to use liquid medium, DON'T add agar._  
 
 ##Protocol
-
-Incubate fresh fish, squid, or octopus at 10-15 deg Celcius, half submerged in natural or synthetic seawater (I take it this shouldn't be sterile seawater! This will stink, so do it outside!). Examine at half-day or daily intervals for glowing colonies of bacteria (in total darkness after your eyes are dark adapted).
+1.- Incubate fresh fish, squid, or octopus at 10-15 deg Celcius, half submerged in natural or synthetic seawater (I take it this shouldn't be sterile seawater! This will stink, so do it outside!). Examine at half-day or daily intervals for glowing colonies of bacteria (in total darkness after your eyes are dark adapted).
 
 Streak these colonies on LM (Luminescence Medium). LM is synthetic or natural seawater containing per liter: 3 ml glycerol (glycerine), 5 gram yeast extract, 5 g tryptone, 1 g CaCO3 (powdered limestone or chalk) and 10 g of agar (per litre). For streaking, sterile toothpics can be used (i.e. soak them in ethanol and dry over flame, and use immediately after they cooled down)
 
@@ -55,10 +55,11 @@ Note: Depending on temperature of the room and other factors, a newly streaked c
 
 
 ##References
-http://aem.asm.org/content/69/11/6938.full   
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703662/   
-http://www.disknet.com/indiana_biolab/b203.htm  
-http://www.bionity.com/en/encyclopedia/Vibrio_fischeri.html  
-http://www.instructables.com/id/Bioluminescent-Bacterial-Lightbulb-Water-Polluti/  
+[1] https://microbewiki.kenyon.edu/index.php/Vibrio_fischeri   
+[2] http://aem.asm.org/content/69/11/6938.full   
+[3] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703662/   
+[4] http://www.disknet.com/indiana_biolab/b203.htm  
+[5] http://www.bionity.com/en/encyclopedia/Vibrio_fischeri.html  
+[6] http://www.instructables.com/id/Bioluminescent-Bacterial-Lightbulb-Water-Polluti/  
 
 
