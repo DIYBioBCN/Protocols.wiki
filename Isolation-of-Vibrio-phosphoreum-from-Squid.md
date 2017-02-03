@@ -19,11 +19,12 @@ Aluminium foil
 3 g Beef Extract  
 15 g Agar   
 Adjust pH ~7.3  
-Q.S. destillerd H2O 1000ml  
-_Note: If you want to use liquid medium, DON'T add agar._  
+Q.S. destilled H2O 1000ml  
+_Note: If you need to use liquid medium, DON'T add agar._  
 
 ##Protocol
-1.- Incubate fresh fish, squid, or octopus at 10-15 deg Celcius, half submerged in natural or synthetic seawater (I take it this shouldn't be sterile seawater! This will stink, so do it outside!). Examine at half-day or daily intervals for glowing colonies of bacteria (in total darkness after your eyes are dark adapted).
+1.- Prepare your petri dishes as shown HERE.
+2.- Incubate fresh fish, squid, or octopus at 10-15 deg Celcius, half submerged in natural or synthetic seawater (I take it this shouldn't be sterile seawater! This will stink, so do it outside!). Examine at half-day or daily intervals for glowing colonies of bacteria (in total darkness after your eyes are dark adapted).
 
 Streak these colonies on LM (Luminescence Medium). LM is synthetic or natural seawater containing per liter: 3 ml glycerol (glycerine), 5 gram yeast extract, 5 g tryptone, 1 g CaCO3 (powdered limestone or chalk) and 10 g of agar (per litre). For streaking, sterile toothpics can be used (i.e. soak them in ethanol and dry over flame, and use immediately after they cooled down)
 
