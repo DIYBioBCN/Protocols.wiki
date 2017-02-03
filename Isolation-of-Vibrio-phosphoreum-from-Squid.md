@@ -24,16 +24,19 @@ _Note: If you need to use liquid medium, DON'T add agar._
 
 ##Protocol
 1.- Prepare your petri dishes as shown HERE.
-2.- Leave your squid in the fridge (~4°C) for 12-24h.   
+2.- Leave your squid in the fridge (~4°C) for 12-24h. This should help to  
+
+Remove the squid from the bag and allow the ink to remain.
+Heat up your loop until it glows, allow it to cool for min, or use your sterile q-tip.
+Dip the loop/q-tip into the ink.
+Next streak the petri dish of bacteria food that you made with the loop or q-tip. (if you did good sterile technique, your dishes should not have any bacterial colonies growing on them when you streak it.)
+Streak the plates into 3-4 zones using an interrupted pattern as shown in the pic, this will help isolated colonies grow. Separate each streak with heating up your loop or using a new sterile q-tip. (The bacteria don't like to glow unless they are in isolated colonies, they are kinda shellfish uh I mean selfish)
+Place the plate in a cool dark (18-25 C) place and watch it grow and glow! I wrapped mine in newspaper to make sure they are in the dark. 
+Note: Depending on temperature of the room and other factors, a newly streaked colony will take about 18-48 hours to grow large enought to turn on their glowing genes (lux genes).
 
 Streak these colonies on LM (Luminescence Medium). LM is synthetic or natural seawater containing per liter: 3 ml glycerol (glycerine), 5 gram yeast extract, 5 g tryptone, 1 g CaCO3 (powdered limestone or chalk) and 10 g of agar (per litre). For streaking, sterile toothpics can be used (i.e. soak them in ethanol and dry over flame, and use immediately after they cooled down)
 
-I looked up agar, and it is a linear complex sugar made from beta-galactopyranose linked to 3,6-anhydro-L-galactopyranose. Basically, its just a polysaccharide/carbohydrate, or complex sugar. I should think any other complex sugar would do, such as starch, alginate (a linear complex sugar made from beta-D-mannuronic acid and alpha-L-guloronic acid) etc. 
 
-Regarding tryptone, this is a pancreatic digest of casein, a protein. I should think any protein extract should do, you will get that in Health shops/Fitness shops etc. 
-Yeast extract is similarly easy to get, it is basically a whole cell lysate of yeat, and thus contains vitamins, protein, DNA/RNA, lipids, minerals etc. Isn't Marmite a yeast extract?
-
-Anyway, back to the isolation of Photobacterium phosphoreum!  
 
 So, once you have streaked luminous colonies onto the plates, you can either grow them at room temp. or at 4 deg C (fridge). With the latter, check every day for growth by looking at the plates in the dark!  
 
@@ -46,13 +49,7 @@ How cool is that!!
 Anyway, apparently it is better to use fresh fish from a fish market next shore lines, simply because transport wasn't so long and the fish are fresh. Water from a salt water aquarium gives varying, but usually poor results. If you live inland and happen to be on a seacoast, place a fresh squid in a plastic bag with trapped air and place it in crushed ice for storage for the trip home. For better results place fish or part of a fish in a jar that is pushed into crushed ice in a cooler. The purpose of the jar is to protect any growing colonies from smearing. By the time you get home glowing colonies may be present. After one or two days at 4 to 18C, luminous colonies may be present. Examine the squid or fish daily. Incubation at 15 to 20C may be the best temperature. Or use your home refrigerator which is about 4 C or above.  
 
 
-Remove the squid from the bag and allow the ink to remain.
-Heat up your loop until it glows, allow it to cool for min, or use your sterile q-tip.
-Dip the loop/q-tip into the ink.
-Next streak the petri dish of bacteria food that you made with the loop or q-tip. (if you did good sterile technique, your dishes should not have any bacterial colonies growing on them when you streak it.)
-Streak the plates into 3-4 zones using an interrupted pattern as shown in the pic, this will help isolated colonies grow. Separate each streak with heating up your loop or using a new sterile q-tip. (The bacteria don't like to glow unless they are in isolated colonies, they are kinda shellfish uh I mean selfish)
-Place the plate in a cool dark (18-25 C) place and watch it grow and glow! I wrapped mine in newspaper to make sure they are in the dark. 
-Note: Depending on temperature of the room and other factors, a newly streaked colony will take about 18-48 hours to grow large enought to turn on their glowing genes (lux genes).
+
 
 
 ##References
@@ -62,5 +59,5 @@ Note: Depending on temperature of the room and other factors, a newly streaked c
 [4] http://www.disknet.com/indiana_biolab/b203.htm  
 [5] http://www.bionity.com/en/encyclopedia/Vibrio_fischeri.html  
 [6] http://www.instructables.com/id/Bioluminescent-Bacterial-Lightbulb-Water-Polluti/  
-
-
+[7] https://www.biologycorner.com/worksheets/squid_virtual.html  
+[8] http://www.cosee-west.org/Jun23-272008/Sperber_Squid%20Dissection.pdf
