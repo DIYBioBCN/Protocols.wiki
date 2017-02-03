@@ -15,30 +15,12 @@ Med size Erlenmeyer flask (optional)
 1 g Glycerol  
 10 g Peptone  
 3 g Beef Extract  
+15 g Agar   
 Adjust pH ~7.3  
 Q.S. destillerd H2O 1000ml  
-_Note: to obtain solid medium, add 15g agar._  
-
-###Standard Growth medium for Vibrio sp.  
-0.38 M NaCl  
-0.02 M MgCl2 · 6H2O  
-0.25 M MgSO4 · 7H2O  
-8 mM KCl  
-0.5% peptone  
-0.3% yeast extract  
-0.3% glycerol as a growth medium  
-Q.S. destillerd H2O 1000ml  
-
-###Artificial seawater  
-0.4 M NaCl  
-0.1 M MgSO4 · 7H2O  
-0.02 M KCl  
-0.02 M CaCl2 · 2H2O 
-Q.S. destillerd H2O 1000ml  
+_Note: If you want to use liquid medium, DON'T add agar._  
 
 ##Protocol
-
-ISOLATION  
 
 Incubate fresh fish, squid, or octopus at 10-15 deg Celcius, half submerged in natural or synthetic seawater (I take it this shouldn't be sterile seawater! This will stink, so do it outside!). Examine at half-day or daily intervals for glowing colonies of bacteria (in total darkness after your eyes are dark adapted).
 
