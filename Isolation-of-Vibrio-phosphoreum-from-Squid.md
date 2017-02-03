@@ -1,5 +1,5 @@
 ##Description
-_Using common household items, you can culture Vibrio fischeri bacteria._  
+_Using common household items, you can culture Vibrio sp bacteria._  
  
 Vibrio fischeri is a rod-shaped bacterium found globally in the marine environments. It has bioluminescent properties, and is found predominantly in symbiosis with various marine animals, such as the bobtail squid.  
 The bioluminescence of _V.fischeri_ is caused by transcription induced by population-dependent quorum sensing and it appears to follow a circadian rhythm (brighter during the nighttime than daytime).  
@@ -24,7 +24,7 @@ _Note: If you need to use liquid medium, DON'T add agar._
 
 ##Protocol
 1.- Prepare your petri dishes as shown HERE.
-2.- Incubate fresh fish, squid, or octopus at 10-15 deg Celcius, half submerged in natural or synthetic seawater (I take it this shouldn't be sterile seawater! This will stink, so do it outside!). Examine at half-day or daily intervals for glowing colonies of bacteria (in total darkness after your eyes are dark adapted).
+2.- Leave your squid in the fridge (~4°C) for 12-24h.   
 
 Streak these colonies on LM (Luminescence Medium). LM is synthetic or natural seawater containing per liter: 3 ml glycerol (glycerine), 5 gram yeast extract, 5 g tryptone, 1 g CaCO3 (powdered limestone or chalk) and 10 g of agar (per litre). For streaking, sterile toothpics can be used (i.e. soak them in ethanol and dry over flame, and use immediately after they cooled down)
 
