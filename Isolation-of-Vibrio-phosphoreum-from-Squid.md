@@ -5,8 +5,8 @@ Vibrio fischeri is a rod-shaped bacterium found globally in the marine environme
 The bioluminescence of _V.fischeri_ is caused by transcription induced by population-dependent quorum sensing and it appears to follow a circadian rhythm (brighter during the nighttime than daytime).  
 
 ##Materials
-Fresh squid, as fresh as possible (Markets next to shorelines are best)   
-Sterile Petri Dishes (or glass bowls that can withstand being boiled)   
+Squid, as fresh as possible (Markets next to shorelines are best)   
+Sterile Petri dishes (or glass bowls that can withstand being boiled)   
 Sterile Q tip (solid wire loop, sterile toothpick)  
 Pressure cooker  
 Erlenmeyer (or similar)  
@@ -23,19 +23,18 @@ Q.S. destilled H2O 1000ml
 _Note: If you need to use liquid medium, DON'T add agar._  
 
 ##Protocol
-1.- Prepare your petri dishes as shown HERE.
-2.- Remove the ink bag from your squid. 
+1.- Prepare your petri dishes as shown HERE.  
+2.- Remove the ink bag from your squid.  
 _Note: You dont want to break the ink bag. Check squid dissection links before proceed. Put your ink bag inside a sterile recipient to avoid ink dissemintaion once you break the bag._  
-3.- Being near a bunsen burner, heat up your loop until it glows and allow it to cool.
+3.- Being near a bunsen burner, heat up your loop until it glows and allow it to cool.  
 4.- Dip the loop into the ink.  
-5.- Streak the petri dish with the loop into 3-4 zones using an interrupted pattern, as shown HERE. 
-_Note: Vibrio sp won't glow unless they are in isolated colonies._  
-6.- Cover your petri dishes with aluminium foil in order to keep it as dark as possible.
+5.- Streak the petri dish with the loop into 3-4 zones using an interrupted pattern, as shown HERE.  
+_Note: Vibrio sp won't glow unless they are in isolated colonies._   
+6.- Cover your petri dishes with aluminium foil in order to keep it as dark as possible.  
 7.- Leave your petri dishes insde a fridge (~4°C) for 24-48h.  
 _Note: Depending on several factors (temperature, specie, etc...) the time needed to see luminiscene may change._  
 8.- Observe your petri dishes in a dark room.  
 _Note: Make sure your eyes are acomodated to darkness before checking the luminiscene. Also, if you want to take pictures, setup all equipment needed before proceed._  
-
 
 ##References
 [1] https://microbewiki.kenyon.edu/index.php/Vibrio_fischeri   
@@ -45,4 +44,4 @@ _Note: Make sure your eyes are acomodated to darkness before checking the lumini
 [5] http://www.bionity.com/en/encyclopedia/Vibrio_fischeri.html  
 [6] http://www.instructables.com/id/Bioluminescent-Bacterial-Lightbulb-Water-Polluti/  
 [7] https://www.biologycorner.com/worksheets/squid_virtual.html  
-[8] http://www.cosee-west.org/Jun23-272008/Sperber_Squid%20Dissection.pdf
+[8] http://www.cosee-west.org/Jun23-272008/Sperber_Squid%20Dissection.pdf  
