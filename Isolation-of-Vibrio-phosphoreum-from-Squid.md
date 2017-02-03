@@ -12,7 +12,7 @@ Pressure cooker
 Erlenmeyer (or similar)  
 Aluminium foil  
 
-###DIY Growth medium for Vibrio sp.  
+###DIY Growth medium for _Vibrio sp._  
 30 g NaCl  
 1 g Glycerol  
 10 g Peptone  
@@ -24,32 +24,17 @@ _Note: If you need to use liquid medium, DON'T add agar._
 
 ##Protocol
 1.- Prepare your petri dishes as shown HERE.
-2.- Leave your squid in the fridge (~4°C) for 12-24h. This should help to  
-
-Remove the squid from the bag and allow the ink to remain.
-Heat up your loop until it glows, allow it to cool for min, or use your sterile q-tip.
-Dip the loop/q-tip into the ink.
-Next streak the petri dish of bacteria food that you made with the loop or q-tip. (if you did good sterile technique, your dishes should not have any bacterial colonies growing on them when you streak it.)
-Streak the plates into 3-4 zones using an interrupted pattern as shown in the pic, this will help isolated colonies grow. Separate each streak with heating up your loop or using a new sterile q-tip. (The bacteria don't like to glow unless they are in isolated colonies, they are kinda shellfish uh I mean selfish)
-Place the plate in a cool dark (18-25 C) place and watch it grow and glow! I wrapped mine in newspaper to make sure they are in the dark. 
-Note: Depending on temperature of the room and other factors, a newly streaked colony will take about 18-48 hours to grow large enought to turn on their glowing genes (lux genes).
-
-Streak these colonies on LM (Luminescence Medium). LM is synthetic or natural seawater containing per liter: 3 ml glycerol (glycerine), 5 gram yeast extract, 5 g tryptone, 1 g CaCO3 (powdered limestone or chalk) and 10 g of agar (per litre). For streaking, sterile toothpics can be used (i.e. soak them in ethanol and dry over flame, and use immediately after they cooled down)
-
-
-
-So, once you have streaked luminous colonies onto the plates, you can either grow them at room temp. or at 4 deg C (fridge). With the latter, check every day for growth by looking at the plates in the dark!  
-
-For growth in liquid medium, just leave out the agar (whcih is the gelling agent). 
-So I would first grow the bacteria on the fish, and meanwhile prepare covered plates with the growth medium. Alternateively, use a small bottle that is sterile (Ethanol-rinsed) and poor in the hot growth medium. Let it cool down, and once at room temperature, add a bit of the luminous colonies from the fish. Only very very little is needed! Even if you dont see anything you have picked up on the tooth pick, there still will be zillions of bacteria on it! 
-Then grow the bacteria for a day or two, take out a small amount and bubble it with air! Luminescence will ensue! Apparently, luminescence can be so bright that you can read a newspaper with it in the dark!
-How cool is that!!  
-
-
-Anyway, apparently it is better to use fresh fish from a fish market next shore lines, simply because transport wasn't so long and the fish are fresh. Water from a salt water aquarium gives varying, but usually poor results. If you live inland and happen to be on a seacoast, place a fresh squid in a plastic bag with trapped air and place it in crushed ice for storage for the trip home. For better results place fish or part of a fish in a jar that is pushed into crushed ice in a cooler. The purpose of the jar is to protect any growing colonies from smearing. By the time you get home glowing colonies may be present. After one or two days at 4 to 18C, luminous colonies may be present. Examine the squid or fish daily. Incubation at 15 to 20C may be the best temperature. Or use your home refrigerator which is about 4 C or above.  
-
-
-
+2.- Remove the ink bag from your squid. 
+_Note: You dont want to break the ink bag. Check squid dissection links before proceed. Put your ink bag inside a sterile recipient to avoid ink dissemintaion once you break the bag._  
+3.- Being near a bunsen burner, heat up your loop until it glows and allow it to cool.
+4.- Dip the loop into the ink.  
+5.- Streak the petri dish with the loop into 3-4 zones using an interrupted pattern, as shown HERE. 
+_Note: Vibrio sp won't glow unless they are in isolated colonies._  
+6.- Cover your petri dishes with aluminium foil in order to keep it as dark as possible.
+7.- Leave your petri dishes insde a fridge (~4°C) for 24-48h.  
+_Note: Depending on several factors (temperature, specie, etc...) the time needed to see luminiscene may change._  
+8.- Observe your petri dishes in a dark room.  
+_Note: Make sure your eyes are acomodated to darkness before checking the luminiscene. Also, if you want to take pictures, setup all equipment needed before proceed._  
 
 
 ##References
