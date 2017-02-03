@@ -1,5 +1,5 @@
 # Description
-This is a guide about how to prepare homemade agar plates in order to cultivate different microorganisms. Here you'll find how to sterilize material and media, but also the recipes for different bacteria growth media.  
+This is a guide about how to sterilize material and media for the wetlab using homemade tools. 
 
 Microbes live and survive in all habitable, and even in some seemingly inhabitable environments. As a consequence, if these microbes are not removed, then they will growth and contaminate your media so you wont end up culturing your bacteria. 
 Waste materials produced from microbiology experiments will contain living microorganisms and these can represent a very real contamination hazard. As a consequence, all cultures and materials containing these lifeforms must be inactivated before disposal. 
