@@ -1,6 +1,7 @@
 ##Description
+_Using common household items, you can culture Vibrio fischeri bacteria._   
 Vibrio fischeri is a rod-shaped bacterium found globally in the marine environments. It has bioluminescent properties, and is found predominantly in symbiosis with various marine animals, such as the bobtail squid.  
-The bioluminescence of V. fischeri is caused by transcription induced by population-dependent quorum sensing. The luminescence is only seen when population density reaches a certain level and it appears to follow a circadian rhythm (brighter during the nighttime than daytime).  
+The bioluminescence of _V.fischeri_ is caused by transcription induced by population-dependent quorum sensing and it appears to follow a circadian rhythm (brighter during the nighttime than daytime).  
 
 ##Materials
 Fresh squid, as fresh as possible (Markets next to shorelines are best)   
