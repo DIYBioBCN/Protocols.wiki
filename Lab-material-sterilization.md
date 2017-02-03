@@ -26,7 +26,8 @@ Solid items can be wrapped in aluminium foil but will need to be dried afterward
 
 ##Dry-Heat Sterilization
 The dry-heat sterilization process works via conduction whereby heat is absorbed by the exterior surfaces of an item and then gradually passes throughout it so that eventually the entire object reaches the proper temperature required to achieve sterilization. Air is a poor conductor of heat and consequently, the times needed for sterilization here are much longer than for autoclaving.  
-Effective time and temperature and temperature combinations for dry-heat sterilization are 170°C for 1 hour and consequently, a conventional household oven is ideal for this process. This method is usually used for materials which can withstand the high temperatures (not media), such as metal and glass, and for those which could either be corroded by steam or must remain dry. Again materials can be wrapped in foil to maintain sterility after treatment.
+
+Effective time and temperature combination for dry-heat sterilization are 170°C for 1 hour and consequently, a conventional household oven is ideal for this process. This method is usually used for materials which can withstand the high temperatures (not media), such as metal and glass, and for those which could either be corroded by steam or must remain dry. Again materials can be wrapped in foil to maintain sterility after treatment.
 
 ##Flaming
 Flaming involves placing an object in a flame with the help of Bunsen burner (or alcohol lamp, gas cooker or portable gas burner). The item is left in the flame until it glows red and the intense heat ensures that any microbe is rapidly inactivated.  
