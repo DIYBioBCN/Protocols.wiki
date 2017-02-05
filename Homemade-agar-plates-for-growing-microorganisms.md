@@ -11,10 +11,10 @@ Microorganisms may be grown in liquid, solid or semisolid media. The media inclu
 Agar is a natural compound that is extracted from certain types of red-purple marine algae and it has a number of unique properties that make it the gelling agent of choice for microbiology. It melts at approximately 85°C, a different temperature from that at which it solidifies, ~45°C, allowing it to form a strong gel at room temperature but which remains firm at temperatures up to 65°C. Gelatin can be used instead of agar, but keep in mind that some bacteria can degrade gelatin but not agar. 
 
 ##How to prepare agar medium
+Use next table as a reference. You can adjust the hardness of your media by adjunsting the quantity of agar.
 
-Recipe: Agar + Distilled Water = Yield  
-|Agar	|Distilled Water  |Yield     |
-|-------|:---------------:|---------:|
+| **Agar**	| **Distilled Water** | **Yield    **|
+| ----- |:---------------:|---------:|
 |23 g   |1000 ml          |50 plates |
 |11.5 g |500 ml           |25 plates |
 |9.2 g  |400 ml           |20 plates |
