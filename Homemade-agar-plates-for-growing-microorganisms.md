@@ -13,7 +13,7 @@ Agar is a natural compound that is extracted from certain types of red-purple ma
 ##How to prepare agar medium
 Use next table as a reference. You can adjust the hardness of your media by adjunsting the quantity of agar.
 
-| __Agar	| Distilled Water | Yield    __|
+| Agar	| Distilled Water | Yield    |
 | ----- |:---------------:|---------:|
 |23 g   |1000 ml          |50 plates |
 |11.5 g |500 ml           |25 plates |
