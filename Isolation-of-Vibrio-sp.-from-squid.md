@@ -13,14 +13,16 @@ Erlenmeyer (or similar)
 Aluminium foil  
 
 ###DIY Growth medium for _Vibrio sp._  
-30 g NaCl  
-1 g Glycerol  
-10 g Peptone  
-3 g Beef Extract  
-15 g Agar   
+| Item  | Quantity |
+| ----- |---------:|
+| NaCl   | 30.00 g |
+| Glycerol  | 1.00 g|
+| Peptone | 10.00 g  |
+|Beef extract | 3.00 g|
+| Water| 1000 ml  |
+
 Adjust pH ~7.3  
-Q.S. destilled H2O 1000ml  
-_Note: If you need to use liquid medium, DON'T add agar._  
+_Note: If you need to growth bacteria in liquid medium, DON'T add agar._  
 
 ##Protocol
 1.- Prepare your petri dishes as shown HERE.  
