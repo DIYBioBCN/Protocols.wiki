@@ -2,16 +2,19 @@
 This is a guide about how to prepare homemade agar plates in order to cultivate different microorganisms.  
 
 #Bacterial agar media  
-_Note: During sterilization the molten agar will tend to sink to the bottom of the containers so to ensure a uniform distribution before pouring, the media should be gently shaken after sterilization. Don’t take too much time over this as agar will set to form a firm gel in the bottle at less than 45°C._  
-
 Bacteria display a huge range of nutritional and physical requirements for growth and accordingly, there is no single medium or environment that will allow the cultivation of all bacteria. Some bacteria will grow in little more than water whilst others are a little more demanding and require certain complex nutrients. In the lab these needs are most often met by including extracts or enzymatic digests of meat, milk, plants or yeast. Fortunately, many of these ingredients have counterparts on supermarket shelves and simple microbiological media can be easily made at home without having to resort to commercial media suppliers, who would most likely not release the materials to the general public in any case. More esoteric ingredients however, such as brain-heart infusion or defibrinated horse blood, are not likely to be as readily available to the home microbiologist.  
 
 Microorganisms may be grown in liquid, solid or semisolid media. The media included in this manual are all for solid media because these allow the formation of colonies and consequently, are the most useful for assessing the diversity of bacteria from different environments, for the isolation of pure cultures and for the short-term maintenance of microbes. To make solid medium add 1 to 2% agar to a solution of appropriate nutrients in order to convert it into a solid gel.  
 
+Culture mediums presented here will support the growth of many bacteria including pathogens. They must be handled and used in accordance with good microbiological practice. It should only be disposed of via a validated method that ensures the complete inactivation of any microorganism which grows on it. The mediums are intended for only the non-specific isolation of bacteria from the environment and to reduce the risk of the growth of pathogenic bacteria the plates should be incubated at 25°C.  
+
 Agar is a natural compound that is extracted from certain types of red-purple marine algae and it has a number of unique properties that make it the gelling agent of choice for microbiology. It melts at approximately 85°C, a different temperature from that at which it solidifies, ~45°C, allowing it to form a strong gel at room temperature but which remains firm at temperatures up to 65°C. Gelatin can be used instead of agar, but keep in mind that some bacteria can degrade gelatin but not agar. 
 
+
 ##How to prepare agar medium
-Use next table as a reference. You can adjust the hardness of your media by adjunsting the quantity of agar.
+**CAUTION** Molten agar is very hot and can produce seriuos burns. It is mandatory the use of heat gloves.
+
+Use next table as a reference. You can adjust the hardness of your media by adjusting the quantity of agar.
 
 | Agar	| Distilled Water | Yield    |
 | ----- |:---------------:|---------:|
@@ -20,34 +23,26 @@ Use next table as a reference. You can adjust the hardness of your media by adju
 |9.2 g  |400 ml           |20 plates |
 |4.6 g  |200 ml           |10 plates |
 
+Molten agar will tend to sink to the bottom of the containers so to ensure a uniform distribution before pouring, the media should be gently shaken after sterilization. Don’t take too much time over this as agar will set to form a firm gel in the bottle at less than 45°C. In case you need to keep your agar media liquid, you can make use of the oven or a wather bath.
 
-
-
-
-
-
-
-Suspend all the ingredients in 800ml of water (desionized>destilled>bottled, preferably in a saucepan. Bring to the boil and continue to stir and simmer until all of the particles of agar have dissolved. This step may take some time but it is crucial to ensure that all of the agar has dissolved. If the medium is to be used without complete sterilization it may be cooled at this point to 55 oC and poured into Petri dishes. At this point the medium can also be sterilized by heating it in a household pressure cooker at maximum pressure for 20 minutes. Cool and pour as described above. 
-
-Solid microbiological media is prepared clear plastic disposable Petri dishes, typically 95 or 100 mm in diameter. Also, you can use reusable glass Petri dishes with lids, jam jar or even baking cupcakes/muffins. These can all be covered with foil to maintain sterility during incubation.  
+1.- Suspend all the ingredients in 1000ml of water (desionized>destilled>bottled, preferably) in saucepan.  
+2.- Heat above 65°C and continue to stir until all of the particles of agar have dissolved. This step may take some time but it is crucial to ensure that all of the agar has dissolved. Avoid boiling.  
+4.- Put your agar media into pyrex bottles (jam jar as alternative). 
+3.- Sterilize the agar media with the aim of a pressure cooker as shown HERE (maximum pressure for 20 minutes).  
+4.- Once the agar media is enough cool (~55°C), you can pour into Petri dishes (jam jar or baking cupcakes, that must be covered with foil to maintain sterility during incubation).  
 
 
 ##General Kitchen Agar (GKA)  
-General Kitchen Agar is a novel modification of Plate Count Agar. It can be used for obtaining microbial counts from any environment, and is specifically designed for use in facilities where the availability of chemicals may be restricted by Health and Safety issues or by problems with supply. Unlike any other microbiological agar, it is edible, but consumption is not recommended once it has been inoculated.  
+General Kitchen Agar is an adaptation of the LB agar. It can be used for obtaining microbial counts from any environment, and is specifically designed for use in facilities where the availability of chemicals may be restricted.
 
-Principles of the Medium  
-The casein present in dried skimmed milk powder provides amino acids and other complex nitrogenous substances that are necessary to support bacterial growth. Marmite, is a form of yeast extract, and primarily supplies the B-complex vitamins need as co-factors. Honey is a natural source of carbohydrates (fructose and glucose) and provides the energy source for growth. The medium can be supplemented with various natural chromogenic compounds that will change colour depending on microbial activity (extract of red cabbage and turmeric are recommended).  
-
-Directions for Preparation  
 Formula Per Litre (1 litre makes approximately 40 agar plates)  
-Dried Skimmed Milk Powder (Marvel, or Supermarket Own Brands).......5.0 g  
-Marmite (or Vegimite or Bovril).. ..............................................................2.5 g  
-Honey................................. .....................................................................1.0 g  
-Agar (Clearspring but many brands are available)...................................15.0g  
-Natural chromogenic supplement (optional)  
-Suspend the above ingredients in 1 Litre of purified water (any bottled still mineral water should be suitable) in a saucepan. Bring to the boil and continue to stir and simmer until all of the particles of agar have dissolved. This step may take some time but it is crucial to ensure that all of the agar has dissolved. If the medium is to be used without complete sterilization it may be cooled at this point to 55 oC and poured into Petri dishes. At this point the medium can also be sterilized by heating it in a household pressure cooker at maximum pressure for 20 minutes. Cool and pour as described above.  
-Notes
-This is a highly nutritious medium that will support the growth of many bacteria including pathogens. It must therefore only be handled and used in accordance with good microbiological practice. It should only be disposed of via a validated method that ensures the complete inactivation of any microorganism which grows on it. The medium is intended for only the non-specific isolation of bacteria from the environment and to reduce the risk of the growth of pathogenic bacteria the plates should be incubated at 25 oC.  
+Dried Skimmed Milk Powder .......10.0 g  
+Yeast extract..............................................................5.0 g  
+Honey................................. .....................................................................2.0 g  
+Agar ...................................15.0 g  
+Water 1000 ml  
+
+
 
 ##Cyanobacterial Kitchen Agar (CKA)  
 Background and Intended Use  
@@ -106,5 +101,8 @@ flame (other flames will also work). Do not move the slide so slowly that the ed
 4. When the slide has cooled, cover the sample smear with the methylene blue stain solution (King British Methylene Blue). Allow the stain to work for 2 minutes. Remove the stain by rinsing with water from a tap and gently blot (do not rub) the stain dry using tissue paper. Air dry to ensure any residual water is removed and then observe with a microscope. You will need at least 400 x magnifications to see bacteria and other microbes, and preferably 1000x to see bacteria properly.
 
 # References
+[] https://www.elabprotocols.com/
+[] https://www.addgene.org/protocols/pouring-lb-agar-plates/?gclid=CL2_8Njs-NECFbgy0wod66kALQ
 [] http://biohackacademy.github.io/bha4/cultivation-media/
+[] http://ajph.aphapublications.org/doi/book/10.2105/MBEF.0222
 [] https://exploringtheinvisible.files.wordpress.com/2012/11/manual.pdf  
