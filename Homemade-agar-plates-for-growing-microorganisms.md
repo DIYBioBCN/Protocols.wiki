@@ -6,14 +6,31 @@ _Note: During sterilization the molten agar will tend to sink to the bottom of t
 
 Bacteria display a huge range of nutritional and physical requirements for growth and accordingly, there is no single medium or environment that will allow the cultivation of all bacteria. Some bacteria will grow in little more than water whilst others are a little more demanding and require certain complex nutrients. In the lab these needs are most often met by including extracts or enzymatic digests of meat, milk, plants or yeast. Fortunately, many of these ingredients have counterparts on supermarket shelves and simple microbiological media can be easily made at home without having to resort to commercial media suppliers, who would most likely not release the materials to the general public in any case. More esoteric ingredients however, such as brain-heart infusion or defibrinated horse blood, are not likely to be as readily available to the home microbiologist.  
 
-Microorganisms may be grown in liquid, solid or semisolid media. The media included in this manual, however, are all for solid media because these allow the formation of colonies and consequently, are the most useful for assessing the diversity of bacteria from different environments, for the isolation of pure cultures and for the short-term maintenance of microbes. To make solid medium add 1 to 2% agar to a solution of appropriate nutrients in order to convert it into a solid gel.  
+Microorganisms may be grown in liquid, solid or semisolid media. The media included in this manual are all for solid media because these allow the formation of colonies and consequently, are the most useful for assessing the diversity of bacteria from different environments, for the isolation of pure cultures and for the short-term maintenance of microbes. To make solid medium add 1 to 2% agar to a solution of appropriate nutrients in order to convert it into a solid gel.  
 
 Agar is a natural compound that is extracted from certain types of red-purple marine algae and it has a number of unique properties that make it the gelling agent of choice for microbiology. It melts at approximately 85°C, a different temperature from that at which it solidifies, ~45°C, allowing it to form a strong gel at room temperature but which remains firm at temperatures up to 65°C. Gelatin can be used instead of agar, but keep in mind that some bacteria can degrade gelatin but not agar. 
 
+##How to prepare agar medium
+
+Recipe: Agar + Distilled Water = Yield  
+|Agar	|Distilled Water  |Yield     |
+|-------|:---------------:|---------:|
+|23 g   |1000 ml          |50 plates |
+|11.5 g |500 ml           |25 plates |
+|9.2 g  |400 ml           |20 plates |
+|4.6 g  |200 ml           |10 plates |
+
+
+
+
+
+
+
+
+Suspend all the ingredients in 800ml of water (desionized>destilled>bottled, preferably in a saucepan. Bring to the boil and continue to stir and simmer until all of the particles of agar have dissolved. This step may take some time but it is crucial to ensure that all of the agar has dissolved. If the medium is to be used without complete sterilization it may be cooled at this point to 55 oC and poured into Petri dishes. At this point the medium can also be sterilized by heating it in a household pressure cooker at maximum pressure for 20 minutes. Cool and pour as described above. 
+
 Solid microbiological media is prepared clear plastic disposable Petri dishes, typically 95 or 100 mm in diameter. Also, you can use reusable glass Petri dishes with lids, jam jar or even baking cupcakes/muffins. These can all be covered with foil to maintain sterility during incubation.  
 
-What follows are descriptions and instructions for a variety of specially developed microbiological agars, suited for 
-isolating particular groups of bacteria, and all of which can be made in the home or kitchen, with readily accessible ingredients.  
 
 ##General Kitchen Agar (GKA)  
 General Kitchen Agar is a novel modification of Plate Count Agar. It can be used for obtaining microbial counts from any environment, and is specifically designed for use in facilities where the availability of chemicals may be restricted by Health and Safety issues or by problems with supply. Unlike any other microbiological agar, it is edible, but consumption is not recommended once it has been inoculated.  
@@ -87,3 +104,7 @@ Directions
 3. In order for the sample to be stained, and to stop the microorganisms simply washing off the slide during this process, it needs to be heat fixed. Holding the slide by one edge (forceps can be used here) pass it slowly through a Bunsen burner
 flame (other flames will also work). Do not move the slide so slowly that the edge of the slide that you're holding heats up to uncomfortable levels. This step leads to the denaturation of proteins causing the microbial cells to stick to the slide. It also kills any microorganisms making them safe for the following steps, and also renders them susceptible to the methylene blue staining
 4. When the slide has cooled, cover the sample smear with the methylene blue stain solution (King British Methylene Blue). Allow the stain to work for 2 minutes. Remove the stain by rinsing with water from a tap and gently blot (do not rub) the stain dry using tissue paper. Air dry to ensure any residual water is removed and then observe with a microscope. You will need at least 400 x magnifications to see bacteria and other microbes, and preferably 1000x to see bacteria properly.
+
+# References
+[] http://biohackacademy.github.io/bha4/cultivation-media/
+[] https://exploringtheinvisible.files.wordpress.com/2012/11/manual.pdf  
