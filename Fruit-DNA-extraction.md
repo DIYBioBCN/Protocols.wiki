@@ -1,11 +1,9 @@
-# Fruit DNA extraction
-## Description
+# Description
 Using common household items, you can perform a DNA extraction from fruits (even your own saliva).  
 This protocol is not intented to use for genetic analysis.  
 No biology skills required.  
 
-
-## Materials
+# Materials
 _Note: make sure you have all the components ready before you start._   
 1. Mortar (alternative: freezer bags, tupperware, ...)  
 2. Frozen strawberries or banana (can be fresh, but better results with frozen material)  
@@ -17,7 +15,7 @@ _Note: make sure you have all the components ready before you start._
 8. Glass stirring rod (alternative: popsicle stick) 
 
 
-## Protocol
+# Protocol
 1. Pick up 2-3 strawberries and remove the leaves.  Place the strawberries in a mortar and mash them until you get an homogeneous liquid.  
 _Note: Frozen sample will make easy to break down the cells._   
 2. Add 10 mL of DNA extraction buffer into the bag.  
@@ -32,7 +30,7 @@ _Note: Add ethanol slowly using the wall of your recipient. You can incline 30-4
 8. You can get the DNA with the aim of glass stirring rod or similar.   
 
 
-## References
+# References
 https://diybio.org/2009/03/20/extract-dna-from-strawberries/   
 http://www.instructables.com/id/Extracting-DNA-from-Strawberries/?ALLSTEPS   
 https://www.genome.gov/pages/education/modules/strawberryextractioninstructions.pdf   
