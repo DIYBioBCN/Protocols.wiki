@@ -36,48 +36,51 @@ Molten agar will tend to sink to the bottom of the containers so to ensure a uni
 ##General Kitchen Agar (GKA)  
 General Kitchen Agar is an adaptation of the LB agar. It can be used for obtaining microbial counts from any environment, and is specifically designed for use in facilities where the availability of chemicals may be restricted.
 
-Formula Per Litre (1 litre makes approximately 40 agar plates)  
-Dried Skimmed Milk Powder .......10.0 g  
-Yeast extract..............................................................5.0 g  
-Honey................................. .....................................................................2.0 g  
-Agar ...................................23.0 g  
-Water 1000 ml  
-
+| Item  | Quantity |
+| ----- |---------:|
+| Dried Skimmed Milk Powder   | 10.00 g |
+| Honey | 2.00 g  |
+| Water| 1000 ml  |
 
 
 ##Cyanobacterial Kitchen Agar (CKA)  
 Cyanobacteria are a very common and one of the largest and most important groups of bacteria on earth. They can be found in almost every conceivable environment. Also known by the first organisms to evolve to become photosynthetic.  Once the medium is made and inoculated with cyanobacteria, it must be incubated in daylight to allow the bacteria to carry out photosynthesis.  
 Be careful handling bacteria and water from blooms as some cyanobacteria produce powerful toxins.  
 
-| 2x Mineral Stock   ||
+***Mineral Stock (2x)***
+
+| Item  | Quantity |
 | ----- |---------:|
 | Miracle-Gro All Purpose All Purpose Soluble Plant Food   | 2.50 ml |
-| Chalk (finely ground)| 1g  |
-| Natural Bottled Spring Water| 500ml  |
+| Chalk (finely ground)| 1.00 g  |
+| Natural Bottled Spring Water| 500 ml  |
 
-|Agar Solution|
+***Agar Solution***
+
+| Item  | Quantity |
 | ----- |---------:|
-|Agar|3.0g|
-|Natural Bottled Spring Water|100ml|
+| Agar   | 3.00 ml |
+| Natural Bottled Spring Water| 100 ml  |
 
-Make up the two separate stock solutions as outlined above and sterilize them. When the two solutions are cool enough to handle safely, combine them and make sure that they are mixed thoroughly. Pour into suitable containers and allow to set before using. Please note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
-
-
+Prepare the two separate stock solutions as outlined above and sterilize them. When the two solutions are cool enough to handle safely, combine them and make sure that they are mixed thoroughly. Pour into suitable containers and allow to set before using. Note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
 
 
 ##Bioluminescent Kitchen Agar (BKA)  
 Background and Intended Use  
 Many bioluminescent bacteria are marine in origin so the media used to grow them has to mimic some of the properties of seawater and consequently the media contains a high concentration of salt. The source of the salt is important here and it is better to use natural sea salt as will also contain natural minerals and not additives like refined salt. These bacteria also require amino acids and small fragments of protein for growth.
 
-Marigold Swiss Vegetable Boullion Powder (8g gives slightly better bioluminescence but 2g gives slightly less light but results in larger colony formation)
-Marmite Yeast Extract 0.7 g
-Saxa Sea Salt 15.0g
-Glycerine 5g
-Ground Chalk 2.5g
-Agar 7.5g
 
-Suspend the above ingredients in 500ml of purified water (any bottled still mineral water should be suitable) in a saucepan. Bring to the boil and continue to stir and simmer until all of the particles of agar have dissolved. This step may take some time but it is crucial to ensure that all of the agar has dissolved. If the medium is to be used without complete sterilization it may be cooled at this point to 55 oC and poured into Petri dishes. At this point the medium can also be sterilized by heating it in a household pressure cooker at maximum pressure for 20 minutes. Please note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
+| Item  | Quantity |
+| ----- |---------:|
+| Marigold Swiss Vegetable Boullion Powder   | 2.00 ml* |
+| Yeast Extract| 0.70 g  |
+|Saxa Sea Salt |15.00 g
+|Glycerine | 5.00 g|
+| Natural Bottled Spring Water| 500 ml  |
+|Ground Chalk |2.50 g| 
+| Agar | 7.50 g |
 
+_*8g gives slightly better bioluminescence but 2g gives slightly less light but results in larger colony formation._  
 
 # References
 [] https://www.elabprotocols.com/  
