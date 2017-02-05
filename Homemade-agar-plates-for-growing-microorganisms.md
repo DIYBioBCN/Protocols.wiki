@@ -45,25 +45,20 @@ Water 1000 ml
 
 
 ##Cyanobacterial Kitchen Agar (CKA)  
-Background and Intended Use  
-Cyanobacteria are a type of bacteria that have formed the oldest fossils known, from more than 3.5 billion years ago, and yet they are still very common and are one of the largest and most important groups of bacteria on earth. Today, they can be found in almost every conceivable environment on earth, from oceans to fresh water, from bare rock to soil and even in the most extreme niches such as hot springs and in Antarctic ice. Their story is also intricately linked to the evolution of more complex life on earth as they were the first organisms to evolve to become photosynthetic, that is, to be able convert the simple gas carbon dioxide into more complex carbon compounds (particularly sugars) using light as an energy source. As oxygen is produced as a by-product of this process, as a consequence of this cyanobacteria also created the oxygen rich conditions in our planet's early atmosphere that were necessary for the evolution of all oxygen-dependent life including us. The other great contribution made by cyanobacteria is the origin of plants. The chloroplast, a small body within all plant cells which carries out the vital process of photosynthesis is actually derived from a cyanobacterium which some time during the late Proterozoic, or in the early Cambrian periods took residence in a larger type of cell and began making food for its host cell via photosynthesis return for accommodation.  
+Cyanobacteria are a type of bacteria that have formed the oldest fossils known (>3.5 billion years ago) and yet they are still very common and are one of the largest and most important groups of bacteria on earth. Today, they can be found in almost every conceivable environment on earth, from oceans to fresh water, from bare rock to soil and even in the most extreme niches such as hot springs and in Antarctic ice. They were the first organisms to evolve to become photosynthetic.  Once the medium is made and inoculated with cyanobacteria, it must be incubated in daylight to allow the bacteria to carry out photosynthesis.  
+Be careful handling bacteria and water from blooms as some cyanobacteria produce powerful toxins.  
 
-Principles of the Medium  
-As mentioned above cyanobacteria are photosynthetic and will grow on little more than water, air (carbon dioxide) and light. As a consequence of this this media provides the cyanobacteria with just essential minerals and they are able to grow on this media by using light to manufacture their own food. The soluble plant food and the chalk in the media are an ideal source of minerals for the These must be sterilized separately from the agar and then added to the agar when cool to prevent the components reacting together at high temperature. Once the medium is made and inoculated with cyanobacteria, it must be incubated in daylight to allow the bacteria to carry out photosynthesis.  
-
-Directions for Preparation  
-2x Mineral Stock:
+***2x Mineral Stock***
 Miracle-Gro All Purpose All Purpose Soluble Plant Food………………...2 x 1.25ml measures  
-Chalk (finely ground from a natural source)……………………………… 1g  
+Chalk (finely ground)……………………………… 1g  
 Natural Bottled Spring Water………………………………………………... 500ml  
-Agar Solution:
-Agar (Clearspring but many brands are available)...................................3.0g
+
+***Agar Solution***
+Agar ...................................3.0g
 Natural Bottled Spring Water…………………………………………………100ml
-Make up the two separate stock solutions as outlined above. Sterilize these by heating them in a household pressure cooker at maximum pressure for 20 minutes. When the two solutions are cool enough to handle safely, combine them and make sure that they are mixed thoroughly. Pour into suitable containers and allow to set before using. Please note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
 
+Make up the two separate stock solutions as outlined above and sterilize them. When the two solutions are cool enough to handle safely, combine them and make sure that they are mixed thoroughly. Pour into suitable containers and allow to set before using. Please note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
 
-Notes  
-Cyanobacteria only grow in water or extremely damp places so lakes and ponds are a good source of these bacteria. Cyanobacteria can also grow to very high levels in waters polluted with agricultural fertilisers and form the extensive and visible blooms that appear as a blue-green paint or scum and these would be a good source. Be careful handling bacteria and water from such blooms as some cyanobacteria produce powerful toxins.  
 
 
 
