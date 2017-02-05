@@ -7,7 +7,7 @@ Please, if you find any error or know how to improve any protocol, let us know :
 
 [Homemade agar plates for growing microorganisms] (https://github.com/DIYBioBCN/Protocols/wiki/Homemade-agar-plates-for-growing-microorganisms)
 
-[Isolation of _Vibrio sp._ from squid] (https://github.com/DIYBioBCN/Protocols/wiki/Isolation-of-Vibrio-sp.-from-squid)  
+[Isolation of _Aliivibrio fischeri_ from squid] (https://github.com/DIYBioBCN/Protocols/wiki/Isolation-of-Aliivibrio-fischeri-from-squid)  
 
 [Lab material sterilization] (https://github.com/DIYBioBCN/Protocols/wiki/Lab-material-sterilization)  
 
