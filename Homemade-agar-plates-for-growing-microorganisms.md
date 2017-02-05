@@ -49,11 +49,11 @@ Water 1000 ml
 Cyanobacteria are a very common and one of the largest and most important groups of bacteria on earth. They can be found in almost every conceivable environment. Also known by the first organisms to evolve to become photosynthetic.  Once the medium is made and inoculated with cyanobacteria, it must be incubated in daylight to allow the bacteria to carry out photosynthesis.  
 Be careful handling bacteria and water from blooms as some cyanobacteria produce powerful toxins.  
 
-| 2x Mineral Stock   |
+| 2x Mineral Stock   ||
 | ----- |---------:|
-|Miracle-Gro All Purpose All Purpose Soluble Plant Food   |2.50 ml|
-|Chalk (finely ground)| 1g  |
-|Natural Bottled Spring Water|500ml  |
+| Miracle-Gro All Purpose All Purpose Soluble Plant Food   | 2.50 ml |
+| Chalk (finely ground)| 1g  |
+| Natural Bottled Spring Water| 500ml  |
 
 |Agar Solution|
 | ----- |---------:|
