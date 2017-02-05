@@ -1,6 +1,7 @@
 #Description  
 This is a guide about how to prepare homemade agar plates in order to cultivate different microorganisms.  
 You can download a spreadsheet form HERE.
+You can download a list of ingredients from professional or alternatives [HERE](http://biohackacademy.github.io/bha4/cultivation-media/Material%20List.ods) resources.
 
 #Bacterial agar media  
 Bacteria display a huge range of nutritional and physical requirements for growth and accordingly, there is no single medium or environment that will allow the cultivation of all bacteria. Some bacteria will grow in little more than water whilst others are a little more demanding and require certain complex nutrients. In the lab these needs are most often met by including extracts or enzymatic digests of meat, milk, plants or yeast. Fortunately, many of these ingredients have counterparts on supermarket shelves and simple microbiological media can be easily made at home without having to resort to commercial media suppliers, who would most likely not release the materials to the general public in any case. More esoteric ingredients however, such as brain-heart infusion or defibrinated horse blood, are not likely to be as readily available to the home microbiologist.  
