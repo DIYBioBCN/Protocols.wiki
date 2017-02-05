@@ -17,12 +17,12 @@ Agar is a natural compound that is extracted from certain types of red-purple ma
 
 Use next table as a reference. You can adjust the hardness of your media by adjusting the quantity of agar.
 
-| Agar	| Distilled Water | Yield    |
-| ----- |:---------------:|---------:|
-|23 g   |1000 ml          |50 plates |
-|11.5 g |500 ml           |25 plates |
-|9.2 g  |400 ml           |20 plates |
-|4.6 g  |200 ml           |10 plates |
+| Agar	| Water | Yield    |
+| ----- |:------:|---------:|
+|23 g   |1000 ml |50 plates |
+|11.5 g |500 ml |25 plates |
+|9.2 g  |400 ml  |20 plates |
+|4.6 g  |200 ml |10 plates |
 
 Molten agar will tend to sink to the bottom of the containers so to ensure a uniform distribution before pouring, the media should be gently shaken after sterilization. Don’t take too much time over this as agar will set to form a firm gel in the bottle at less than 45°C. In case you need to keep your agar media liquid, you can make use of the oven or a wather bath.
 
@@ -39,6 +39,7 @@ General Kitchen Agar is an adaptation of the LB agar. It can be used for obtaini
 | Item  | Quantity |
 | ----- |---------:|
 | Dried Skimmed Milk Powder   | 10.00 g |
+| Yeast extract | 3.00|
 | Honey | 2.00 g  |
 | Water| 1000 ml  |
 
@@ -53,32 +54,30 @@ Be careful handling bacteria and water from blooms as some cyanobacteria produce
 | ----- |---------:|
 | Miracle-Gro All Purpose All Purpose Soluble Plant Food   | 2.50 ml |
 | Chalk (finely ground)| 1.00 g  |
-| Natural Bottled Spring Water| 500 ml  |
+| Water| 500 ml  |
 
 ***Agar Solution***
 
 | Item  | Quantity |
 | ----- |---------:|
 | Agar   | 3.00 ml |
-| Natural Bottled Spring Water| 100 ml  |
+| Water| 100 ml  |
 
 Prepare the two separate stock solutions as outlined above and sterilize them. When the two solutions are cool enough to handle safely, combine them and make sure that they are mixed thoroughly. Pour into suitable containers and allow to set before using. Note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
 
 
 ##Bioluminescent Kitchen Agar (BKA)  
-Background and Intended Use  
-Many bioluminescent bacteria are marine in origin so the media used to grow them has to mimic some of the properties of seawater and consequently the media contains a high concentration of salt. The source of the salt is important here and it is better to use natural sea salt as will also contain natural minerals and not additives like refined salt. These bacteria also require amino acids and small fragments of protein for growth.
-
+Many bioluminescent bacteria are marine in origin so the media used to grow them has to mimic some of the properties of seawater and consequently the media contains a high concentration of salt. The source of the salt is important here and it is better to use natural sea salt as will also contain natural minerals and not additives like refined salt. These bacteria also require amino acids and small fragments of protein for growth.  
 
 | Item  | Quantity |
 | ----- |---------:|
 | Marigold Swiss Vegetable Boullion Powder   | 2.00 ml* |
-| Yeast Extract| 0.70 g  |
+| Yeast Extract| 1.50 g  |
 |Saxa Sea Salt |15.00 g
 |Glycerine | 5.00 g|
-| Natural Bottled Spring Water| 500 ml  |
 |Ground Chalk |2.50 g| 
 | Agar | 7.50 g |
+| Water| 500 ml  |
 
 _*8g gives slightly better bioluminescence but 2g gives slightly less light but results in larger colony formation._  
 
