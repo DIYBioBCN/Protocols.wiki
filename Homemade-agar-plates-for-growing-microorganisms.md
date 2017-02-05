@@ -64,40 +64,21 @@ Make up the two separate stock solutions as outlined above and sterilize them. W
 
 ##Bioluminescent Kitchen Agar (BKA)  
 Background and Intended Use  
-Where there is no sunlight, living organisms can create their own form of biological light called bioluminescence. In fact, it is estimated that 90% of deep-sea marine life produce this form of light and they use it to attract prey or mates, to distract or repel predators, and for communication. Some, but not all of the organisms that use bioluminescence cannot produce light themselves and have to rely on bioluminescent bacteria to do this for them. In these situations, the animal and bacterium form a complex relationship whereby, the bacterium gains a home and is fed, and the host gains the ability to make light and to put this light to its own uses. Certain types of bioluminescent bacteria live in seawater on marine animals and, the latter make a good source for these interesting bacteria.  
+Many bioluminescent bacteria are marine in origin so the media used to grow them has to mimic some of the properties of seawater and consequently the media contains a high concentration of salt. The source of the salt is important here and it is better to use natural sea salt as will also contain natural minerals and not additives like refined salt. These bacteria also require amino acids and small fragments of protein for growth.
 
-Principles of the Medium  
-As mentioned above many bioluminescent bacteria are marine in origin so the media used to grow them has to mimic some of the properties of seawater and consequently the media contains a high concentration of salt. The source of the salt is important here and it is better to use natural sea salt as will also contain natural minerals and not additives like refined salt. These bacteria also require amino acids and small fragments of protein for growth and the hydrolysed vegetable in the Marigold Swiss Vegetable Boullion Powder provides an excellent source of these. Marmite, is a form of yeast extract, and primarily supplies the B-complex vitamins the bacteria need as co-factors. Glycerine (also known as glycerol) is available from most pharmacies and is source of carbon and also provides the energy source for growth and light production. As the bacteria grow they produce acids which unless neutralised will kill them. Chalk (essentially calcium carbonate) is included in the media because it reacts with the acids to neutralise them.  
-
-Directions for Preparation  
 Marigold Swiss Vegetable Boullion Powder (8g gives slightly better bioluminescence but 2g gives slightly less light but results in larger colony formation)
 Marmite Yeast Extract 0.7 g
 Saxa Sea Salt 15.0g
 Glycerine 5g
 Ground Chalk 2.5g
 Agar 7.5g
+
 Suspend the above ingredients in 500ml of purified water (any bottled still mineral water should be suitable) in a saucepan. Bring to the boil and continue to stir and simmer until all of the particles of agar have dissolved. This step may take some time but it is crucial to ensure that all of the agar has dissolved. If the medium is to be used without complete sterilization it may be cooled at this point to 55 oC and poured into Petri dishes. At this point the medium can also be sterilized by heating it in a household pressure cooker at maximum pressure for 20 minutes. Please note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
-Notes  
-This media can be made as a liquid broth if the agar is omitted. If you don’t have a laboratory source of bioluminescent bacteria, you can immerse fresh (and not previously frozen seafood, like fish, squid, and prawns) into the broth. If you leave this for a few days in a cool room, this will enrich for bioluminescent bacteria and you can then culture and isolate these on BKA.
 
-.
-
-4. Ehrlich Staining
-Background and Intended Use
-Bacterial and other microbial cells are usually colourless because the cytoplasm is mostly transparent, and so even when viewed a microscope, they are not generally visible. As a consequence of this bacteria and some other microorganisms need to be stained to make them visible.
-Paul Ehrlich was a German physician who made countless contributions to science, in fields as diverse as histology, haematology, immunology, oncology, microbiology and pharmacology. In the course of his investigations Ehrlich came across the dye methylene blue, which he regarded as particularly suitable dye for staining bacteria. The process here is inspired by Ehrlich’s early studies on staining bacteria and is a simple off-the-shelf/ DIYBio-staining procedure for bacteria, other microbes, human cells and DNA. It is based on methylene blue which is readily available as a “fish medicine”. The brand I used here is King British Methylene Blue. It works very well as it comes in the bottle, and without the need for any messy preparation.
-Methylene blue is unable to penetrate living cells and will thus leave them unstained. However dead cells are unable to keep the methylene blue from penetrating them and will stain blue. It will also specifically stain DNA blue.
-Clean a glass microscope slide (or some other form of glass) and spread the sample to be observed over the slide
-Directions
-1. Clean a glass slide (or other form of glass) and place the sample to be examined on the slide. If the sample is liquid then it should be spread over the slide to form a thin a film. If the sample is solid then it will need to be mixed with a small volume of water before spreading.
-2. Allow the spread sample (called the smear) to air dry. It’s best not to heat the sample nor blow on it to quicken drying because this could force bacteria into the air leading to contamination and possible infection.
-3. In order for the sample to be stained, and to stop the microorganisms simply washing off the slide during this process, it needs to be heat fixed. Holding the slide by one edge (forceps can be used here) pass it slowly through a Bunsen burner
-flame (other flames will also work). Do not move the slide so slowly that the edge of the slide that you're holding heats up to uncomfortable levels. This step leads to the denaturation of proteins causing the microbial cells to stick to the slide. It also kills any microorganisms making them safe for the following steps, and also renders them susceptible to the methylene blue staining
-4. When the slide has cooled, cover the sample smear with the methylene blue stain solution (King British Methylene Blue). Allow the stain to work for 2 minutes. Remove the stain by rinsing with water from a tap and gently blot (do not rub) the stain dry using tissue paper. Air dry to ensure any residual water is removed and then observe with a microscope. You will need at least 400 x magnifications to see bacteria and other microbes, and preferably 1000x to see bacteria properly.
 
 # References
-[] https://www.elabprotocols.com/
-[] https://www.addgene.org/protocols/pouring-lb-agar-plates/?gclid=CL2_8Njs-NECFbgy0wod66kALQ
-[] http://biohackacademy.github.io/bha4/cultivation-media/
-[] http://ajph.aphapublications.org/doi/book/10.2105/MBEF.0222
+[] https://www.elabprotocols.com/  
+[] https://www.addgene.org/protocols/pouring-lb-agar-plates/?gclid=CL2_8Njs-NECFbgy0wod66kALQ  
+[] http://biohackacademy.github.io/bha4/cultivation-media/  
+[] http://ajph.aphapublications.org/doi/book/10.2105/MBEF.0222  
 [] https://exploringtheinvisible.files.wordpress.com/2012/11/manual.pdf  
