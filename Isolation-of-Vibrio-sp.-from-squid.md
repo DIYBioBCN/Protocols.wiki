@@ -1,7 +1,7 @@
 ##Description
 _Using common household items, you can culture Vibrio sp bacteria._  
  
-Vibrio fischeri is a rod-shaped bacterium found globally in the marine environments. It has bioluminescent properties, and is found predominantly in symbiosis with various marine animals, such as the bobtail squid.  
+_Vibrio sp._ is a rod-shaped bacterium found globally in the marine environments which has bioluminescent properties, and is found predominantly in symbiosis with various marine animals, such as the bobtail squid.  
 The bioluminescence of _V.fischeri_ is caused by transcription induced by population-dependent quorum sensing and it appears to follow a circadian rhythm (brighter during the nighttime than daytime).  
 
 ##Materials
