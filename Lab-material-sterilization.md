@@ -12,7 +12,8 @@ In microbiology laboratories, the most widely-used method for heat sterilization
 For the homemade microbiologuist, a conventional pressure cooker is a very effective tool. 
 
 ###How to autoclave using a pressure cooker
-1.- Pour 2-3cm of tap water into the bottom of the pressure cooker. 
+1.- Add 2-3cm of tap water into the bottom of the pressure cooker. 
+_Note: Water volume depends on your pressure cooker total volume._  
 2.- Put the metal trivet inverted in the bottom of the pressure cooker. Place material to sterilize in the top of the trivete.  
 3.- For liquid media, PYREX-like glass vessels are mandatory. Containers must have tops that can be fitted loose, and therefore vented, and should be capable of holding at least 20% more than the intended volume of medium, to allow for expansion during sterilization. If screw cap jars are used, the cap must be loosened prior to sterilization.  
 Solid items can be wrapped in aluminium foil but will need to be dried afterwards without opening the packet to maintain sterility.  
@@ -39,5 +40,7 @@ The heated item must also be cooled before it can be used to transfer microbes a
 A variation on flaming is to dip the object in 100% ethanol (at home methylated spirits is an ideal substitute for this) and then to merely touch the object briefly to the flame, but not hold it there. The ethanol will ignite and burn off in a few seconds. This process will kill most but not all microbes.
 
 #References
-
-[1] https://exploringtheinvisible.files.wordpress.com/2012/11/manual.pdf
+[1] https://en.wikipedia.org/wiki/Sterilization_(microbiology)  
+[2] http://www.sciencedirect.com/science/article/pii/0167701296008433  
+[3] http://www.umsl.edu/~microbes/sterilizing.pdf  
+[4] https://exploringtheinvisible.files.wordpress.com/2012/11/manual.pdf  
