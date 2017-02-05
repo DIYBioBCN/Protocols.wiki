@@ -46,17 +46,19 @@ Water 1000 ml
 
 
 ##Cyanobacterial Kitchen Agar (CKA)  
-Cyanobacteria are a type of bacteria that have formed the oldest fossils known (>3.5 billion years ago) and yet they are still very common and are one of the largest and most important groups of bacteria on earth. Today, they can be found in almost every conceivable environment on earth, from oceans to fresh water, from bare rock to soil and even in the most extreme niches such as hot springs and in Antarctic ice. They were the first organisms to evolve to become photosynthetic.  Once the medium is made and inoculated with cyanobacteria, it must be incubated in daylight to allow the bacteria to carry out photosynthesis.  
+Cyanobacteria are a very common and one of the largest and most important groups of bacteria on earth. They can be found in almost every conceivable environment. Also known by the first organisms to evolve to become photosynthetic.  Once the medium is made and inoculated with cyanobacteria, it must be incubated in daylight to allow the bacteria to carry out photosynthesis.  
 Be careful handling bacteria and water from blooms as some cyanobacteria produce powerful toxins.  
 
-***2x Mineral Stock***
-Miracle-Gro All Purpose All Purpose Soluble Plant Food………………...2 x 1.25ml measures  
-Chalk (finely ground)……………………………… 1g  
-Natural Bottled Spring Water………………………………………………... 500ml  
+| 2x Mineral Stock   |
+| ----- |---------:|
+|Miracle-Gro All Purpose All Purpose Soluble Plant Food   |2.50 ml|
+|Chalk (finely ground)| 1g  |
+|Natural Bottled Spring Water|500ml  |
 
-***Agar Solution***
-Agar ...................................3.0g
-Natural Bottled Spring Water…………………………………………………100ml
+|Agar Solution|
+| ----- |---------:|
+|Agar|3.0g|
+|Natural Bottled Spring Water|100ml|
 
 Make up the two separate stock solutions as outlined above and sterilize them. When the two solutions are cool enough to handle safely, combine them and make sure that they are mixed thoroughly. Pour into suitable containers and allow to set before using. Please note that the calcium carbonate present in the chalk is insoluble and will not dissolve and to mix it into the media the container should be shaken gently just before pouring.  
 
